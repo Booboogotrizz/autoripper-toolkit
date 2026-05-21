@@ -1,0 +1,13 @@
+# Runtime state + logs
+*.log
+*.lock
+autoripper_notifier_state.json
+disc_checker_state.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
