@@ -71,7 +71,7 @@ Result: zero `pythonw` processes hanging around when you're not actually ripping
 ### 1. Clone
 
 ```powershell
-git clone https://github.com/Booboogotrizz/autoripper-toolkit
+git clone https://github.com/rngauf/autoripper-toolkit
 cd autoripper-toolkit
 ```
 
